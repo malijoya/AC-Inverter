@@ -1,0 +1,30 @@
+# Android App Bundles and APKs (build artifacts)
+*.aab
+*.apk
+
+# Keystore and signing credentials (SENSITIVE - never make public)
+*.jks
+*.keystore
+KEYSTORE_CREDENTIALS.txt
+
+# Unpacked AAB build output (internal tool artifacts)
+aab_unpacked/
+
+# Generated resources
+R.java
+BuildConfig.java
+*.dex
+
+# Capacitor / Ionic local build output
+www/plugins/
+# .capacitor/
+
+# Node modules (if any)
+node_modules/
+
+# Temporary / intermediate files
+*.unsigned.aab
+
+# OS junk
+.DS_Store
+Thumbs.db
